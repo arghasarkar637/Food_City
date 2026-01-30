@@ -1,0 +1,81 @@
+{% extends "core/base.html" %}
+{% load static %}
+
+{% block title %} Menu {% endblock title %}
+
+{% block maincontent %}
+<section class="py-16 bg-gradient-to-b from-orange-50 to-white">
+  <div class="container mx-auto px-6 md:px-12">
+    <!-- Heading menu  -->
+    <h2 class="text-4xl font-bold text-center text-orange-600 mb-12"
+        style="font-family: 'Dancing Script', cursive;">
+      Our Delicious Menu
+    </h2>
+
+    <!-- grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+      <!-- Menu item 1 -->
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-lg p-6 text-center transition transform hover:-translate-y-1">
+        <img src="{% static 'core/image/butter_chicken.jpg' %}"
+             alt="Butter Chicken"
+             class="w-full h-56 object-cover rounded-xl mb-4">
+        <h3 class="text-xl font-semibold text-gray-800">Butter Chicken</h3>
+        <p class="text-gray-600 mt-2">Rich creamy tomato gravy with tender chicken pieces.</p>
+        <p class="text-orange-600 font-bold mt-2">₹249</p>
+      </div>
+
+      <!-- Menu item 2 -->
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-lg p-6 text-center transition transform hover:-translate-y-1">
+        <img src="{% static 'core/image/fried_rice.jpg' %}" 
+             alt="Fish Curry"
+             class="w-full h-56 object-cover rounded-xl mb-4">
+        <h3 class="text-xl font-semibold text-gray-800">Mixed fried rice</h3>
+        <p class="text-gray-600 mt-2">Rice with various meats, vegetables and spices.</p>
+        <p class="text-orange-600 font-bold mt-2">₹279</p>
+      </div>
+
+      <!-- Menu item 3 -->
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-lg p-6 text-center transition transform hover:-translate-y-1">
+        <img src="{% static 'core/image/paneer_butter_masala.jpg' %}" 
+             alt="Paneer"
+             class="w-full h-56 object-cover rounded-xl mb-4">
+        <h3 class="text-xl font-semibold text-gray-800">Paneer Butter Masala</h3>
+        <p class="text-gray-600 mt-2">Soft paneer cubes in buttery tomato curry.</p>
+        <p class="text-orange-600 font-bold mt-2">₹219</p>
+      </div>
+
+      <!-- Menu item 4 -->
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-lg p-6 text-center transition transform hover:-translate-y-1">
+        <img src="{% static 'core/image/momos.jpg' %}" 
+             alt="Momos"
+             class="w-full h-56 object-cover rounded-xl mb-4">
+        <h3 class="text-xl font-semibold text-gray-800">Steamed Momos</h3>
+        <p class="text-gray-600 mt-2">Juicy dumplings with spicy chutney.</p>
+        <p class="text-orange-600 font-bold mt-2">₹129</p>
+      </div>
+
+      <!-- Menu Item 5 -->
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-lg p-6 text-center transition transform hover:-translate-y-1">
+        <img src="{% static 'core/image/biryani.jpg' %}" 
+             alt="Biryani"
+             class="w-full h-56 object-cover rounded-xl mb-4">
+        <h3 class="text-xl font-semibold text-gray-800">Hyderabadi Biryani</h3>
+        <p class="text-gray-600 mt-2">Flavored rice with marinated chicken and spices.</p>
+        <p class="text-orange-600 font-bold mt-2">₹299</p>
+      </div>
+
+      <!-- Menu Item 6 -->
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-lg p-6 text-center transition transform hover:-translate-y-1">
+        <img src="{% static 'core/image/pasta.jpg' %}" 
+             alt="Pasta"
+             class="w-full h-56 object-cover rounded-xl mb-4">
+        <h3 class="text-xl font-semibold text-gray-800">Creamy Pasta</h3>
+        <p class="text-gray-600 mt-2">Italian-style creamy white sauce pasta.</p>
+        <p class="text-orange-600 font-bold mt-2">₹169</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+{% endblock maincontent %}

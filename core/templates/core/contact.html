@@ -1,0 +1,57 @@
+{% extends "core/base.html" %}
+{% load static %}
+
+{% block title %}Contact{% endblock title %}
+
+{% block maincontent %}
+<section class="py-16 bg-orange-50">
+  <div class="container mx-auto px-6 md:px-12 max-w-3xl">
+
+    <!-- Heading contact-->
+    <h2 class="text-4xl font-bold text-orange-600 text-center mb-12" style="font-family: 'Dancing Script', cursive;">
+      Contact Us
+    </h2>
+
+    <!-- Contact card -->
+    <div class="bg-white rounded-2xl shadow-xl p-8 space-y-6">
+      
+      <!-- Name -->
+      <div class="flex items-center space-x-4">
+        <span class="font-semibold text-gray-700 w-36">Name:</span>
+        <span class="text-gray-800">Argha Sarkar</span>
+      </div>
+
+      <!-- Opening time -->
+      <div class="flex items-center space-x-4">
+        <span class="font-semibold text-gray-700 w-36">Opening Time:</span>
+        <span class="text-gray-800">9:00 AM</span>
+      </div>
+
+      <!-- Closing time -->
+      <div class="flex items-center space-x-4">
+        <span class="font-semibold text-gray-700 w-36">Closing Time:</span>
+        <span class="text-gray-800">10:00 PM</span>
+      </div>
+
+      <!-- Location -->
+      <div class="flex items-start space-x-4">
+        <span class="font-semibold text-gray-700 w-36">Location:</span>
+        <span class="text-gray-800">Food City, Haringhata, India</span>
+      </div>
+
+      <!-- Message form -->
+      <div>
+        <label class="block text-gray-700 mb-2" for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message..."
+                  class="w-full border rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-orange-500"></textarea>
+      </div>
+
+      <button type="submit"
+              class="w-full bg-orange-500 text-white font-semibold py-3 rounded-full hover:bg-orange-600 transition duration-300">
+        Send Message
+      </button>
+
+    </div>
+  </div>
+</section>
+{% endblock maincontent %}

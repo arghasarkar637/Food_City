@@ -1,0 +1,36 @@
+<nav class="flex justify-between items-center bg-orange-100 p-4 shadow w-full">
+    <!-- Logo -->
+    <h1 class="text-2xl font-bold text-orange-600" style="font-family: 'Dancing Script', cursive;">
+        Food_City
+    </h1>
+
+    <!-- Menu Items -->
+    <ul class="flex space-x-6 font-semibold text-gray-700">
+        <li><a href="{% url 'home' %}" class="hover:text-orange-600">Home</a></li>
+        <li><a href="{% url 'menu' %}" class="hover:text-orange-600">Menu</a></li>
+        <li><a href="{% url 'tracking' %}" class="hover:text-orange-600">Order Track</a></li>
+        <li><a href="{% url 'reservation' %}" class="hover:text-orange-600">Reservation</a></li>
+        <li><a href="{% url 'contact' %}" class="hover:text-orange-600">Contact Us</a></li>
+    </ul>
+
+    <!-- Search + Cart -->
+    <div class="flex items-center space-x-4">
+        <!-- Search -->
+        <div class="relative">
+            <input type="text" placeholder="Search" 
+                   class="border rounded-lg px-3 py-1 focus:outline-none focus:ring-2 focus:ring-orange-500">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 absolute right-2 top-1/2 transform -translate-y-1/2 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1110.5 3a7.5 7.5 0 016.15 13.65z" />
+            </svg>
+        </div>
+
+        <!-- Cart Icon -->
+        <div class="relative">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h18l-1.68 9.39A2 2 0 0117.34 14H6.66a2 2 0 01-1.98-1.61L3 3z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 21a2 2 0 100-4 2 2 0 000 4zm8 0a2 2 0 100-4 2 2 0 000 4z" />
+            </svg>
+            <span class="absolute -top-2 -right-2 bg-red-500 text-white rounded-full text-xs px-1">2</span>
+        </div>
+    </div>
+</nav>

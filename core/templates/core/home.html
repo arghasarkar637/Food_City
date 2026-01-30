@@ -1,0 +1,121 @@
+{% extends "core/base.html" %} 
+{% load static %}
+
+{% block title %} Home {% endblock title %}
+{% block hero %}
+<section class="bg-orange-50 py-16">
+  <div class="container mx-auto flex flex-col md:flex-row items-center justify-between px-6 md:px-12">
+    
+    <!-- Left Text -->
+    <div class="text-left md:w-1/2 space-y-4">
+      <h2 class="text-2xl md:text-3xl text-gray-700 font-medium">Enjoy Delicious</h2>
+      <h1 class="text-4xl md:text-5xl font-bold text-orange-600">Traditional Food</h1>
+      <p class="text-gray-500 text-lg">Good food warms the heart and mends the soul.</p>
+      <a href="#"
+         class="inline-block bg-orange-500 text-white px-6 py-3 rounded-full shadow hover:bg-orange-600 transition duration-300">
+        Order Now →
+      </a>
+    </div>
+
+    <!-- Right Image -->
+    <div class="mt-10 md:mt-0 md:w-1/2 flex justify-center">
+      <img src="{% static 'core/image/main.jpg' %}" 
+           alt="Delicious Food" 
+           class="w-80 h-80 object-cover rounded-full shadow-lg">
+    </div>
+  </div>
+</section>
+{% endblock hero %}
+
+{% block maincontent %}
+<section class="py-16 bg-white">
+  <div class="container mx-auto px-6 md:px-12">
+    <h2 class="text-3xl font-bold text-gray-800 text-center mb-10">Popular Dishes</h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+
+      <!-- Dish 1 -->
+      <div class="bg-orange-50 rounded-2xl shadow hover:shadow-lg transition transform hover:-translate-y-1 p-6 text-center">
+        <img src="{% static 'core/image/logo2.jpg' %}" 
+             alt="Butter Chicken" 
+             class="w-full h-56 object-cover rounded-xl mb-4">
+        <h3 class="text-xl font-semibold text-gray-800">Butter Chicken</h3>
+        <p class="text-gray-600 mt-2">A royal dish with a creamy, nutty gravy that offers a rich, unforgettable taste.</p>
+        <a href="#" class="mt-4 inline-block bg-orange-500 text-white px-5 py-2 rounded-full hover:bg-orange-600 transition duration-300">
+          Order Now
+        </a>
+      </div>
+
+      <!-- Dish 2 -->
+      <div class="bg-orange-50 rounded-2xl shadow hover:shadow-lg transition transform hover:-translate-y-1 p-6 text-center">
+        <img src="{% static 'core/image/logo3.jpg' %}" 
+             alt="Salmon Fish Curry" 
+             class="w-full h-56 object-cover rounded-xl mb-4">
+        <h3 class="text-xl font-semibold text-gray-800">Salmon Fish Curry</h3>
+        <p class="text-gray-600 mt-2">Succulent salmon in creamy, spiced curry with a hint of coconut.</p>
+        <a href="#" class="mt-4 inline-block bg-orange-500 text-white px-5 py-2 rounded-full hover:bg-orange-600 transition duration-300">
+          Order Now
+        </a>
+      </div>
+
+      <!-- Dish 3 -->
+      <div class="bg-orange-50 rounded-2xl shadow hover:shadow-lg transition transform hover:-translate-y-1 p-6 text-center">
+        <img src="{% static 'core/image/logo4.jpg' %}" 
+             alt="Paneer Butter Masala" 
+             class="w-full h-56 object-cover rounded-xl mb-4">
+        <h3 class="text-xl font-semibold text-gray-800">Paneer Butter Masala</h3>
+        <p class="text-gray-600 mt-2">Creamy and rich, with a delightful blend of spices — perfect with naan!</p>
+        <a href="#" class="mt-4 inline-block bg-orange-500 text-white px-5 py-2 rounded-full hover:bg-orange-600 transition duration-300">
+          Order Now
+        </a>
+      </div>
+
+      <!-- Dish 4 -->
+      <div class="bg-orange-50 rounded-2xl shadow hover:shadow-lg transition transform hover:-translate-y-1 p-6 text-center">
+        <img src="{% static 'core/image/logo5.jpg' %}" 
+             alt="Steamed Momos" 
+             class="w-full h-56 object-cover rounded-xl mb-4">
+        <h3 class="text-xl font-semibold text-gray-800">Steamed Momos</h3>
+        <p class="text-gray-600 mt-2">Soft and juicy momos served with spicy chutney — a perfect street delight!</p>
+        <a href="#" class="mt-4 inline-block bg-orange-500 text-white px-5 py-2 rounded-full hover:bg-orange-600 transition duration-300">
+          Order Now
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+{% endblock maincontent %}
+
+{% block about %}
+<section class="py-16 bg-gradient-to-b from-orange-50 to-white text-center">
+  <div class="container mx-auto px-6">
+
+    <!-- Heading -->
+    <h2 class="text-4xl font-bold text-orange-600 mb-10"
+        style="font-family: 'Dancing Script', cursive;">
+      About Us
+    </h2>
+
+    <!-- Image Box -->
+    <div class="max-w-md mx-auto bg-white shadow-xl rounded-2xl overflow-hidden">
+      <img src="{% static 'core/image/healthy_food.jpg' %}" 
+           alt="About Food City" 
+           class="w-full h-64 object-cover">
+
+      <!-- Description -->
+      <div class="p-6">
+        <p class="text-gray-700 text-lg leading-relaxed">
+          Welcome to <span class="font-semibold text-orange-500">Food_City</span> —  
+          where passion meets flavor! We are dedicated to serving fresh, healthy, 
+          and delicious meals prepared with love.  
+          Every dish tells a story — of tradition, care, and taste — 
+          crafted to make your dining experience unforgettable.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+{% endblock about %}
+
